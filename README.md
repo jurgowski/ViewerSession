@@ -1,7 +1,7 @@
 #  ViewerSession
 
 A simple dependency injection framework based on Object types. 
-Dependencies are lazily initializaed upon reference.
+Dependencies are lazily initialized upon reference.
 
 ## Usage
 
